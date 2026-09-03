@@ -1,0 +1,16 @@
+[theme]
+# 互動元素的主要強調色彩（如按鈕、連結、滑桿）
+#primaryColor = "#d33682"
+
+# 主要內容區域背景顏色
+#backgroundColor = "#002b36"
+
+# 側邊欄與多數互動組件的背景顏色
+#secondaryBackgroundColor = "#586e75"
+
+# 幾乎所有文字的顏色
+#textColor = "#fff"
+
+[client]
+# 工具列顯示模式：僅顯示最少量的選項
+toolbarMode = "minimal"
